@@ -51,19 +51,20 @@ The project is structured to follow the **Model-View-Controller** design pattern
 
 ## 📸 Screenshots
 
-| Home Page | Listing Details - 1 (Basic info) | 
-|---|---|
+| Home Page | Listing Details - 1 (Basic info) |
+| :---: | :---: |
 | ![Home](screenshots/home.png) | ![Details](screenshots/listinginfo.png) |
 
 | Category Filter | Listing Details - 2 (Maps & Review) |
-|---|---|
-| ![Create](screenshots/create.png) | ![Map and Reviews](screenshots/mapandreviews.png) |
+| :---: | :---: |
+| ![Filter](screenshots/category.png) | ![Map and Reviews](screenshots/mapandreviews.png) |
 
 | Create Listing | Sign Up Page |
-|---|---|
+| :---: | :---: |
 | ![Create Listing](screenshots/create.png) | ![Sign Up](screenshots/login.png) |
 
 ---
+
 ## 🔮 Future Enhancements
 💳 **Payment Gateway**: Stripe/Razorpay integration for bookings.
 
@@ -72,6 +73,7 @@ The project is structured to follow the **Model-View-Controller** design pattern
 📊 **Admin Dashboard**: Tools for managing users and verifying listings.
 
 ---
+
 ## 👨‍💻 Author
 * Adarsh Kumar Lal
 * Software Engineer | Full-Stack Developer
